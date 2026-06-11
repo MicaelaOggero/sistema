@@ -11,4 +11,12 @@ def crear_productos(padre):
         fg="#2c3e50"
     ).pack(pady=30)
 
+    tk.Label(
+        frame,
+        text="Agregue algo",
+        font=("Arial", 24, "bold"),
+        bg="#f2f2f2",
+        fg="#2c3e50"
+    ).pack(pady=30)
+    
     return frame
